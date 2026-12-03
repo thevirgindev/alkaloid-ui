@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" fill="none">
+  <rect width="1280" height="360" fill="#0B0B0D"/>
+  <g stroke="#18181D" stroke-width="1">
+    <line x1="0" y1="72" x2="1280" y2="72"/>
+    <line x1="0" y1="144" x2="1280" y2="144"/>
+    <line x1="0" y1="216" x2="1280" y2="216"/>
+    <line x1="0" y1="288" x2="1280" y2="288"/>
+    <line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="960" y1="0" x2="960" y2="360"/>
+    <line x1="1120" y1="0" x2="1120" y2="360"/>
+  </g>
+  <rect x="1" y="1" width="1278" height="358" stroke="#1F1F24" stroke-width="2"/>
+  <g transform="translate(148, 108)">
+    <polygon points="72,6 134,42 134,114 72,150 10,114 10,42" fill="#111113" stroke="#2C2C34" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="72,22 120,50 120,106 72,134 24,106 24,50" stroke="#F4F4F5" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M72 46L104 114H90L72 74L54 114H40L72 46Z" fill="#F4F4F5"/>
+    <rect x="56" y="94" width="32" height="7" fill="#111113"/>
+  </g>
+  <text x="330" y="176" fill="#F4F4F5" font-family="Segoe UI Variable Text, Inter, system-ui, sans-serif" font-size="56" font-weight="600" letter-spacing="4">ALKALOID</text>
+  <text x="332" y="218" fill="#A1A1AA" font-family="Cascadia Mono, JetBrains Mono, monospace" font-size="18">Local-first coding agent shell · ACP · MCP · GPUI</text>
+  <g transform="translate(332, 244)">
+    <rect x="0" y="0" width="96" height="28" rx="6" fill="#161619" stroke="#2C2C34"/>
+    <text x="48" y="18" text-anchor="middle" fill="#E4E4E7" font-family="Cascadia Mono, monospace" font-size="12">PLAN/BUILD</text>
+    <rect x="108" y="0" width="84" height="28" rx="6" fill="#161619" stroke="#2C2C34"/>
+    <text x="150" y="18" text-anchor="middle" fill="#5FD08A" font-family="Cascadia Mono, monospace" font-size="12">ACP v1</text>
+    <rect x="204" y="0" width="84" height="28" rx="6" fill="#161619" stroke="#2C2C34"/>
+    <text x="246" y="18" text-anchor="middle" fill="#E8B34B" font-family="Cascadia Mono, monospace" font-size="12">PTY</text>
+    <rect x="300" y="0" width="110" height="28" rx="6" fill="#161619" stroke="#2C2C34"/>
+    <text x="355" y="18" text-anchor="middle" fill="#A1A1AA" font-family="Cascadia Mono, monospace" font-size="12">DIFF REVIEW</text>
+  </g>
+</svg>
