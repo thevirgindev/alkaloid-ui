@@ -15,11 +15,27 @@ Exported GPUI interface layer (`alkaloid-ui`), design tokens (`tokens.json`), cu
 
 ## Google AI Studio Prompt
 
-Use `tokens.json` and `assets/` alongside this prompt in Google AI Studio:
+Use `tokens.json`, `assets/brand/`, and `assets/icons/` from this repository (`https://github.com/thevirgindev/alkaloid-ui`) alongside this prompt in Google AI Studio:
 
 > Build an interactive React + Tailwind UI prototype for **Alkaloid**, a local-first coding-agent desktop app combining OpenCode, T3 Code, Antigravity, Claude Code, and Goose.
-> Use the exact color tokens from `tokens.json` (`#0B0B0D` sidebar/panel/titlebar, `#111113` canvas, `#161619` composer/cards, `#1C1C20` user bubbles, `#1F1F24` hairlines, `#E4E4E7` primary button).
-> Layout: 34px custom titlebar with sidebar toggle; 260px left sidebar (`+ New session`, `Search sessions Ctrl+K`, session rows with hover settle/delete, `Settled` group, bottom `Settings`); centered `740px` conversation stream (empty state with repo/branch/quick chips, right-aligned user bubbles, left-aligned Markdown agent prose with copy/timestamp, collapsible `ToolCallBlock`, inline `PermissionCard`); floating `740px` composer (`@file`/`/` autocomplete, file chips, `+` attach, `Plan/Build`, model, approval mode, Send/Stop); 380px right panel (`WORKSPACE`, `DIFF`, `TERMINAL`); `Ctrl+K` Command Palette and `Settings` modal.
+>
+> **Design Tokens & Assets (already provided in repo)**:
+> - Use the exact tokens in `tokens.json` (`#0B0B0D` sidebar/panel/titlebar, `#111113` canvas, `#161619` composer/cards, `#1C1C20` user bubbles, `#1F1F24` hairline borders, `#2C2C34` strong borders, `#E4E4E7` primary accent, `#5FD08A` success, `#E8B34B` warning, `#F0736F` danger).
+> - Use the existing SVG brand marks in `assets/brand/` (`alkaloid-logo.svg`, `alkaloid-icon.svg`, `alkaloid-banner.svg`) and the existing 16x16 stroke-based SVG UI icons in `assets/icons/` (`new-session.svg`, `search.svg`, `sidebar-left.svg`, `panel-right.svg`, `settings.svg`, `attach.svg`, `send.svg`, `stop.svg`, `chevron-down.svg`, `chevron-right.svg`, `copy.svg`, `check.svg`, `close.svg`, `terminal.svg`, `diff.svg`, `workspace.svg`, `plan.svg`, `build.svg`) — do not invent or replace them with emoji or other icon packs.
+>
+> **Layout & Interactive States**:
+> 1. **Titlebar (34px)**: `#0B0B0D`, `alkaloid-logo.svg` + `sidebar-left.svg` collapse toggle + `Alkaloid` label on left; window controls on right.
+> 2. **Left Sidebar (260px, `#0B0B0D`)**: `+ New session` (`new-session.svg`), `Search sessions Ctrl+K` (`search.svg`), `6px` rounded session rows (`#1C1C20` active) with status dot, truncated title, hover settle (`check.svg`) & delete (`close.svg`), relative time, collapsible `Settled` group, and bottom `Settings` (`settings.svg`) row.
+> 3. **Center Conversation (`#111113`)**:
+>    - Header (44px): `repo / session title` on left; token counter + `panel-right.svg` toggle on right.
+>    - Centered `740px` stream: empty state (repo, branch, 3 quick-action chips), right-aligned `#1C1C20` user bubbles (`max-w 540px`), left-aligned Markdown agent responses with syntax-highlighted code blocks + `copy.svg` + hover timestamp, collapsible `ToolCallBlock` (`chevron-right.svg`/`chevron-down.svg`), inline `PermissionCard` (`Allow once`, `Always allow`, `Deny`).
+>    - Floating `740px` Composer (`#161619`, `12px` radius): `@file` & `/` command autocomplete popover, removable file chips, auto-growing textarea, bottom toolbar with `attach.svg`, `plan.svg`/`build.svg` mode dropdown, model dropdown, approval mode dropdown, and `28x28` `send.svg` / `stop.svg` button.
+> 4. **Right Inspector Panel (380px, `#0B0B0D`)**:
+>    - Tabs with `workspace.svg`, `diff.svg`, `terminal.svg`:
+>    - `WORKSPACE`: Repo/cwd/branch card + provider switcher (`Goose` / `OpenCode`), toggleable Goose extensions (`5/5 · 33/50`), active subagents.
+>    - `DIFF`: `+N -N` summary, `Refresh` / `Stage` / `Send to prompt`, horizontal-scroll unified diff with clickable `36px` line-number gutter for inline review notes.
+>    - `TERMINAL`: Interactive shell output on `#111113`, mono `>` prompt with `^C` interrupt button.
+> 5. **Overlays**: `Ctrl+K` Command Palette (`560px`) and `Settings` modal (`480px`: workspace folder picker, ACP provider, approval mode selector).
 
 ## OpenCode Continuation Prompt
 
