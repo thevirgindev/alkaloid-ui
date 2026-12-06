@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <polygon points="32,6 54,19 54,45 32,58 10,45 10,19" stroke="#F4F4F5" stroke-width="2.5" stroke-linejoin="round"/>
-  <path d="M32 18L44 43H38.5L32 29L25.5 43H20L32 18Z" fill="#F4F4F5"/>
-  <rect x="26" y="37" width="12" height="2.5" fill="#0B0B0D"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+  <path class="alkaloid-pulse-1" d="M10.5 3.5H13.5L16.4 10.5L13.05 11.37L12 8.8L10.7 11.97L6.58 13.02L10.5 3.5Z" fill="currentColor"/>
+  <path class="alkaloid-pulse-2" d="M5.57 15.48L9.73 14.42L7.2 20.5H3.5L5.57 15.48Z" fill="currentColor"/>
+  <path class="alkaloid-pulse-3" d="M13.87 13.36L17.21 12.51L20.5 20.5H16.8L13.87 13.36Z" fill="currentColor"/>
 </svg>

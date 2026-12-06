@@ -17,11 +17,7 @@ Exported GPUI interface layer (`alkaloid-ui`), design tokens (`tokens.json`), cu
 
 Use `tokens.json`, `assets/brand/`, and `assets/icons/` from this repository (`https://github.com/thevirgindev/alkaloid-ui`) alongside this prompt in Google AI Studio:
 
-> Build and refine the UI for **Alkaloid**, a native **Rust + GPUI** (`gpui-kit 0.12` / `gpui-pre 0.3.15`) local-first coding-agent desktop app combining OpenCode, T3 Code, Antigravity, Claude Code, and Goose.
->
-> **Architecture & Constraints**:
-> - Target framework: **GPUI** (Zed-style Rust flexbox `div()` primitives, `RenderOnce` widgets, `Entity` state — no HTML/CSS/JS, no Electron, no WebView). The existing GPUI components are in `src/` (`theme.rs`, `model.rs`, `views/*.rs`, `widgets/*.rs`).
-> - If generating a visual preview or iterating on layout/components, keep every layout primitive 1:1 with GPUI flexbox (`flex`, `flex_col`, `flex_1`, `min_h_0`, `border_1`, `rounded`, `px`, `gap`), so changes translate directly back into `crates/alkaloid-ui/src/`.
+> Build an interactive React + Tailwind UI prototype for **Alkaloid**, a local-first coding-agent desktop app combining OpenCode, T3 Code, Antigravity, Claude Code, and Goose.
 >
 > **Design Tokens & Assets (already provided in repo)**:
 > - Use the exact tokens in `tokens.json` (`#0B0B0D` sidebar/panel/titlebar, `#111113` canvas, `#161619` composer/cards, `#1C1C20` user bubbles, `#1F1F24` hairline borders, `#2C2C34` strong borders, `#E4E4E7` primary accent, `#5FD08A` success, `#E8B34B` warning, `#F0736F` danger).

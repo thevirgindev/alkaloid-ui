@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --font-ui: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #09090B;
+  color: #f4f4f5;
+  font-family: var(--font-ui);
+}
+
+@keyframes alkaloid-shard-sweep {
+  0%, 100% {
+    opacity: 0.78;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  14% {
+    opacity: 1;
+    transform: translate3d(0, -0.45px, 0) scale(1.045);
+  }
+  34% {
+    opacity: 0.82;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.alkaloid-pulse-1,
+.alkaloid-pulse-2,
+.alkaloid-pulse-3 {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: alkaloid-shard-sweep 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.alkaloid-pulse-2 {
+  animation-delay: 0.14s;
+}
+
+.alkaloid-pulse-3 {
+  animation-delay: 0.28s;
+}
+
+/* Respect reduced motion preferences for pane slide & brand pulse transitions */
+@media (prefers-reduced-motion: reduce) {
+  [data-pane-transition] {
+    transition-duration: 0ms !important;
+  }
+  .alkaloid-pulse-1,
+  .alkaloid-pulse-2,
+  .alkaloid-pulse-3 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Hide visual scrollbars across all panels while preserving scroll */
+*,
+*::before,
+*::after {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+*::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+}
+
+.no-scrollbar {
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}

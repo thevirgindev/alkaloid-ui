@@ -1,0 +1,5 @@
+{
+  "name": "Alkaloid",
+  "description": "Local-first coding-agent desktop workbench for multi-session engineering, inline diff review, and workspace shell control.",
+  "requestFramePermissions": []
+}
